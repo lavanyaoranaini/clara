@@ -673,9 +673,9 @@ function importWeekly(inp){
 
 /* ---------- food ---------- */
 const meals={
- breakfast:{t:'🌅 Breakfast',time:'7:30 – 8:30 AM',cur:'Idli, Sambar, Coconut Chutney & Hot Milk',img:'breakfast.jpg',opts:['Idli, Sambar, Coconut Chutney & Hot Milk','Pongal, Sambar & Banana','Upma, Peanut Chutney & Boiled Egg','Dosa, Tomato Chutney & Hot Milk','Poori, Potato Curry & Banana']},
- lunch:{t:'☀️ Lunch',time:'12:30 – 1:45 PM',cur:'Steamed Rice, Dal Tadka, Seasonal Vegetables & Curd',img:'lunch.JPEG',opts:['Steamed Rice, Dal Tadka, Seasonal Vegetables & Curd','Rice, Sambar, Egg Curry & Curd','Veg Pulao, Raita & Boiled Egg','Rice, Gongura Dal, Potato Fry & Curd','Lemon Rice, Tomato Dal & Papad']},
- dinner:{t:'🌙 Dinner',time:'7:30 – 8:45 PM',cur:'Whole Wheat Chapati, Mixed Veg Curry & Banana',img:'dinner.jpg',opts:['Whole Wheat Chapati, Mixed Veg Curry & Banana','Rice, Rasam, Dal & Seasonal Fry','Chapati, Egg Curry & Banana','Ragi Sangati, Chicken Curry & Banana','Veg Fried Rice, Raita & Fruit']}};
+ breakfast:{t:'🌅 Breakfast',time:'7:30 – 8:30 AM',cur:'Idli, Sambar, Coconut Chutney & Hot Milk',img:'breakfast.jpg.jpeg',opts:['Idli, Sambar, Coconut Chutney & Hot Milk','Pongal, Sambar & Banana','Upma, Peanut Chutney & Boiled Egg','Dosa, Tomato Chutney & Hot Milk','Poori, Potato Curry & Banana']},
+ lunch:{t:'☀️ Lunch',time:'12:30 – 1:45 PM',cur:'Steamed Rice, Dal Tadka, Seasonal Vegetables & Curd',img:'lunch.jpeg',opts:['Steamed Rice, Dal Tadka, Seasonal Vegetables & Curd','Rice, Sambar, Egg Curry & Curd','Veg Pulao, Raita & Boiled Egg','Rice, Gongura Dal, Potato Fry & Curd','Lemon Rice, Tomato Dal & Papad']},
+ dinner:{t:'🌙 Dinner',time:'7:30 – 8:45 PM',cur:'Whole Wheat Chapati, Mixed Veg Curry & Banana',img:'Dinner.jpg.jpeg',opts:['Whole Wheat Chapati, Mixed Veg Curry & Banana','Rice, Rasam, Dal & Seasonal Fry','Chapati, Egg Curry & Banana','Ragi Sangati, Chicken Curry & Banana','Veg Fried Rice, Raita & Fruit']}};
 function renderFood(){
   $('foodGrid').innerHTML=Object.entries(meals).map(([k,m])=>`<div class="food-card"><div class="fimg"><span class="badge">⏰ ${m.time}</span><img data-demo="${k}" data-src="${savedImg(k)||m.img}" alt="${k}"></div>
   <div class="fbody"><h3>${m.t}</h3><p id="${k}Text"><strong>Menu:</strong> ${m.cur}</p>
